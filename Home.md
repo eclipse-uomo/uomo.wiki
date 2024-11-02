@@ -12,7 +12,7 @@ Uomo also means "man" or "human" in Italian.
 
 Uomo Vitruviano, the Vitruvian Man by Leonardo da Vinci was created in honour of ancient Roman architect Vitruvius, illustrating based on his publications how to [measure](http://www.chem1.com/acad/webtext/matmeasure/mm1.html) ideal human proportions[[1]](http://thealchemicalegg.com/VitruviusN.html)
 
-![Uomo Vitruviano](https://eclipse.dev/uomo/img/Uomo_Vitruviano_edited.jpg)
+![Uomo Vitruviano](https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg#/media/File:Da_Vinci_Vitruve_Luc_Viatour.jpg)
 
 Given that NASA and other Space Agencies rely on Type Safe Units of Measure APIs after serious and costly incidents in lack of those, one of their greatest hero's
 
